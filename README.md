@@ -1,4 +1,4 @@
-
+[![Python Tests](https://github.com/2410080013-oss/dsa-interview-preparation/actions/workflows/python-tests.yml/badge.svg)](https://github.com/2410080013-oss/dsa-interview-preparation/actions/workflows/python-tests.yml)
 # DSA Interview Preparation 🚀
 
 Welcome to my Data Structures and Algorithms practice repository!
