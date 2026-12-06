@@ -1,10 +1,14 @@
+
 n = int(input())
 arr = list(map(int, input().split()))
 
-largest = arr[0]
+if n == 0:
+    print("Array is empty")
+else:
+    largest = arr[0]
 
-for i in arr:
-    if i > largest:
-        largest = i
+    for i in arr:
+        if i > largest:
+            largest = i
 
-print(largest)
+    print(largest)
