@@ -3,22 +3,34 @@
 
 ## Topics Covered
 
-1. Introduction to Heaps
-2. Min Heap
-3. Max Heap
-4. Heap Implementation
-5. Heap Insertion
-6. Heap Deletion
-7. Heapify
-8. Heap Sort
-9. Kth Largest Element
-10. Kth Smallest Element
-11. Top K Frequent Elements
-12. Merge K Sorted Lists
-13. Priority Queue using Python
+- Introduction to Heaps
+- Min Heap
+- Max Heap
+- Heap Insertion
+- Heap Deletion
+- Heapify
+- Heap Sort
+- Kth Largest Element
+- Kth Smallest Element
+- Top K Frequent Elements
+- Merge K Sorted Lists
+- Priority Queue using Python
+
+## Concepts Learned
+
+- Heap data structure
+- Complete Binary Trees
+- Min Heap and Max Heap properties
+- Heap operations
+- Python heapq library
+- Priority Queue
+- Time and Space Complexity
+
+## Programming Language
+
+Python 3
 
 ## Goal
 
-Understand heap data structures and priority queues
-and learn how to solve common interview problems
-efficiently using Python.
+Learn heap data structures and solve common
+technical interview problems efficiently.
