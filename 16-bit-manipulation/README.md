@@ -1,33 +1,30 @@
 
 # 16 - Bit Manipulation
 
-This folder contains beginner-friendly Python implementations
-of important Bit Manipulation problems.
+This folder contains Python implementations of important
+Bit Manipulation problems.
 
-## Topics Covered
+## Problems Covered
 
-1. Introduction to Binary Numbers
-2. Bitwise AND, OR and XOR
-3. Left Shift and Right Shift
-4. Check if a Number is Even or Odd
-5. Check if a Number is Power of Two
-6. Count Set Bits
-7. Find the Only Non-Repeating Number
-8. Find the Missing Number Using XOR
-9. Swap Two Numbers Using XOR
-10. Generate All Subsets Using Bits
-11. Reverse Bits
-12. Single Number II
+1. Check Even or Odd Using Bits
+2. Check Power of Two
+3. Count Set Bits
+4. Find Single Non-Repeating Number
+5. Find Missing Number Using XOR
+6. Swap Two Numbers Using XOR
+7. Generate All Subsets Using Bits
+8. Reverse Bits
+9. Single Number II
 
 ## Concepts Learned
 
 - Binary Representation
-- Bitwise Operators
-- AND, OR, XOR
-- Bit Shifting
+- Bitwise AND, OR and XOR
+- Left Shift and Right Shift
 - Set Bits
 - XOR Properties
 - Bit Masks
+- Bit Counting
 
 ## Language
 
@@ -35,5 +32,5 @@ Python 3
 
 ## Goal
 
-To understand how bitwise operations work and solve
-problems efficiently using binary representations.
+To understand binary operations and solve problems
+efficiently using bit manipulation.
