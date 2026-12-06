@@ -1,38 +1,43 @@
 
 # 17 - Disjoint Set Union (DSU)
 
-This folder contains Python implementations of important
-Disjoint Set Union problems.
+## Introduction
+Disjoint Set Union (DSU), also called Union-Find, is a data structure used to manage groups of connected elements.
 
-## Topics Covered
+## Problems Covered
 
-1. Introduction to DSU
-2. Find Operation
-3. Union Operation
-4. Path Compression
-5. Union by Rank
-6. Union by Size
-7. Connected Components
-8. Number of Provinces
-9. Detect Cycle Using DSU
-10. Kruskal's Algorithm Using DSU
+1. DSU Find
+2. DSU Union
+3. Path Compression
+4. Union by Rank
+5. Union by Size
+6. Connected Components Using DSU
+7. Number of Provinces
+8. Detect Cycle in an Undirected Graph
+9. Kruskal's Algorithm Using DSU
 
-## Concepts Learned
+## Important Operations
 
-- Disjoint Sets
-- Parent Arrays
-- Find and Union
-- Path Compression
-- Union by Rank
-- Union by Size
-- Graph Connectivity
-- Cycle Detection
+- **Find:** Finds the representative of a set.
+- **Union:** Combines two different sets.
+- **Path Compression:** Makes future Find operations faster.
+- **Union by Rank:** Joins the shorter tree under the taller tree.
+- **Union by Size:** Joins the smaller set under the larger set.
 
-## Language
+## Time Complexity
 
-Python 3
+With path compression and union by rank or size, operations take amortized O(α(n)) time.
 
-## Goal
+Here, α(n) is the inverse Ackermann function, which grows extremely slowly.
 
-To understand how DSU efficiently manages groups
-and helps solve graph connectivity problems.
+## Space Complexity
+
+O(V), where V is the number of elements.
+
+## Applications
+
+- Connected components
+- Cycle detection
+- Minimum Spanning Tree
+- Kruskal's Algorithm
+- Network connectivity
