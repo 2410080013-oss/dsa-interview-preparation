@@ -7,19 +7,29 @@
 - Vertices and Edges
 - Directed and Undirected Graphs
 - Weighted and Unweighted Graphs
-- Graph Representation
-- Adjacency Matrix
 - Adjacency List
+- Adjacency Matrix
 - Breadth First Search (BFS)
 - Depth First Search (DFS)
-- Detect Cycle in a Graph
-- Number of Connected Components
-- Shortest Path Algorithms
+- Cycle Detection
+- Connected Components
+- Shortest Path using BFS
 - Dijkstra's Algorithm
+- Bellman-Ford Algorithm
 - Topological Sorting
 - Minimum Spanning Tree
 - Prim's Algorithm
 - Kruskal's Algorithm
+
+## Concepts Learned
+
+- Graph Representation
+- Graph Traversal
+- Queue and Recursion
+- Cycle Detection
+- Shortest Path Algorithms
+- Minimum Spanning Trees
+- Disjoint Set Union (DSU)
 
 ## Programming Language
 
@@ -27,5 +37,5 @@ Python 3
 
 ## Goal
 
-Understand graph data structures and learn
-important graph algorithms used in technical interviews.
+Understand graph data structures and master
+important graph algorithms for technical interviews.
